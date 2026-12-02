@@ -170,6 +170,6 @@ The first build takes several minutes while Gradle downloads files. Later builds
 ## Author
 
 **Maria Victoria N. Esteban**
-BSIT, National Teachers Colleg
+BSIT, National Teachers College
 
 - GitHub: [@424000472-byte](https://github.com/your-username)
