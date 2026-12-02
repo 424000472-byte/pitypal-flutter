@@ -41,8 +41,6 @@ This repository contains the Stage 1 Flutter prototype: the full UI flow and scr
 - **Bottom navigation:** switch between the main sections from a shared shell
 - **Custom dark theme:** consistent colors and Poppins typography across all screens
 
-> Edit this list to match exactly what your final build does.
-
 ---
 
 ## Tech Stack
@@ -169,21 +167,9 @@ The first build takes several minutes while Gradle downloads files. Later builds
 
 ---
 
-## Roadmap
-
-- [ ] Save data locally or connect a backend
-- [ ] Real authentication
-- [ ] Pity counter and pull statistics
-- [ ] Per-game wish tracking
-- [ ] Notifications for daily reminders
-
-> Replace this with your actual plans.
-
----
-
 ## Author
 
-**Your Name**
-BSIT, National Teachers College
+**Maria Victoria N. Esteban**
+BSIT, National Teachers Colleg
 
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [@424000472-byte](https://github.com/your-username)
