@@ -45,16 +45,6 @@ This repository contains the Stage 1 Flutter prototype: the full UI flow and scr
 
 ---
 
-## Screenshots
-
-Add screenshots to a `screenshots/` folder and link them here.
-
-| Login | Home | Wishes |
-| --- | --- | --- |
-| ![Login](screenshots/login.png) | ![Home](screenshots/home.png) | ![Wishes](screenshots/wishes.png) |
-
----
-
 ## Tech Stack
 
 | Technology | Purpose |
